@@ -1,0 +1,1 @@
+This README file is a document for my web development study from scratch
